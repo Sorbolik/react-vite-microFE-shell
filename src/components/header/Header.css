@@ -1,0 +1,18 @@
+.header {
+  width: 100%;
+  border-bottom: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.header__inner {
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+}
+
+.header__title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0;
+}
